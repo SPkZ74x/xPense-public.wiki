@@ -9,4 +9,4 @@ Any computer that can handle XAMPP can handle xPense.
 
 
 ##### Installation Instructions
-##### Basic Application Configuration
+##### [[Basic Application Configuration]]
