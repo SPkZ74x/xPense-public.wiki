@@ -1,4 +1,7 @@
-`
+These config are for dedicated hosting only. **xPense public beta users do not need to config the system to work for them.**
+
+This are the sample (default) config file:
+<pre>
         public $CFG_Condition = null;
 
 
@@ -27,4 +30,6 @@
 	public $TMPay_MerchID = "TEST";
 	public $TMPay_ReturnURL = "http://";
         public $PAYPAL_MERCH_ID = null;
-`
+</pre>
+
+Config Explanations will come soon.
