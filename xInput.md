@@ -1,9 +1,11 @@
-xNavigator™ are commands bar appeared on the top of dashboard for basic and advanced users to navigate around and doing cool stuff.
+xInput™ are commands bar appeared on the top of dashboard for basic and advanced users to navigate around and doing cool stuff.
 
 Every commands are case-insensitive and arguments are separated by commas (for the sake of mobile users)
 
 Command execution is done asynchronously (for add and remove commands) or synchronously (navigation) 
 Some commands can be customized to ease users
+
+Asynchronous commands can also executed in Facebook Messenger Platform
 
 Example commands:
 
