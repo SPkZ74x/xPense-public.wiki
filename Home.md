@@ -5,4 +5,4 @@ xPense-public is public repo for information and everything about xPense the Per
 
 ## Features
 
-* 
+* [[xInput]]
