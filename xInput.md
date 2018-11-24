@@ -15,7 +15,7 @@ Available commands for xInput™ 1.0:
 * **+c:(MTXcID)** Add new transaction with category for given MTXcID  
 
 
-*These are left for concept purposes only*.
+*These commands below re left for concept purposes only, not to be used in real application*.
 * <del>**AddTX "Bus Fare" 5 -H1M30** (Add a transaction from 1 hour and 30 minutes ago for -5.00)</del>
 * <del>**Scan 15** (Launch MTXcScanner for transaction group ID#15)</del>
 * <del>**GT:DS 2018-03-22 2019-01-15** (Go to daily summary for date 2018-03-22 to 2019-01-15)</del>
