@@ -7,8 +7,14 @@ Some commands can be customized to ease users
 
 Asynchronous commands can also executed in Facebook Messenger Platform
 
-Example commands:
+Available commands for xInput™ 1.0:  
+**(Date in DMY or YMD)** will show daily summary for that date.
+**c:*(MTXcID)*** Launch MTXcScanner for transaction in respective category.
+**tx:*(TXID)*** Launch Edit Menu for selected Transaction with TXID
+**+d:(Date in DMY format)** Add new transaction with given date
+**+c:(MTXcID)** Add new transaction with category for given MTXcID
 
-* **AddTX "Bus Fare" 5 -H1M30** (Add a transaction from 1 hour and 30 minutes ago for -5.00)
+
+<del>* **AddTX "Bus Fare" 5 -H1M30** (Add a transaction from 1 hour and 30 minutes ago for -5.00)
 * **Scan 15** (Launch MTXcScanner for transaction group ID#15)
-* **GT:DS 2018-03-22 2019-01-15** (Go to daily summary for date 2018-03-22 to 2019-01-15)
+* **GT:DS 2018-03-22 2019-01-15** (Go to daily summary for date 2018-03-22 to 2019-01-15)</del>
